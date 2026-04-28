@@ -1,5 +1,4 @@
 # Projektowanie pomieszczeń w wirtualnej rzeczywistości
-Aplikacja została stworzona w ramach pracy inżynierskiej. Jest to aplikacja VR przeznaczona do uruchamiania w trybie PCVR z wykorzystaniem gogli Meta Quest.
 
 ## Opis projektu
 
