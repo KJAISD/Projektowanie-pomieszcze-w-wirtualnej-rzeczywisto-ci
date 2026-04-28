@@ -1,0 +1,327 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kjano\\projekt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\itemmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\itemmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\ui\\main.uxml||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\ui\\main.uxml||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|c:\\users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\ui\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\ui\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\main ui.uxml||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\main ui.uxml||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\StartMenuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\StartMenuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\objectselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\objectselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\walltilesmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\walltilesmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\quadwallmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\quadwallmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\projectsavemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\projectsavemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\floorbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\floorbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\wallpaintmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\wallpaintmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\wallbuildervr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\wallbuildervr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\p1dragdropcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\p1dragdropcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\ui\\vrmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\ui\\vrmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\performancestats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\performancestats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\custombuttonevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:assets\\samples\\xr interaction toolkit\\3.2.1\\world space ui\\scripts\\custombuttonevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kjano\\projekt\\Library\\PackageCache\\com.unity.xr.interaction.toolkit@76258c00be3e\\Runtime\\Inputs\\InputActionManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.xr.interaction.toolkit@76258c00be3e\\Runtime\\Inputs\\InputActionManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kjano\\projekt\\Assets\\new.uss||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\new.uss||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\PrefabReference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D948063E-8B88-E208-C94E-7D86E1AE8179}|Unity.XR.Interaction.Toolkit.Samples.WorldSpaceUI.csproj|solutionrelative:Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\PrefabReference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WallTilesManager.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\WallTilesManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\WallTilesManager.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\WallTilesManager.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\WallTilesManager.cs",
+              "ViewState": "AgIAAFgDAAAAAAAAAAAYwH4DAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T13:26:06.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QuadWallManager.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\QuadWallManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\QuadWallManager.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\QuadWallManager.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\QuadWallManager.cs",
+              "ViewState": "AgIAACoKAAAAAAAAAAAswE8KAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T17:58:43.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PrefabReference.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\PrefabReference.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\PrefabReference.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\PrefabReference.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\PrefabReference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T17:52:31.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StartMenuController.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\StartMenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\StartMenuController.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\StartMenuController.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\StartMenuController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwE0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T15:58:48.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Main UI.uxml",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Main UI.uxml",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Main UI.uxml",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Main UI.uxml",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Main UI.uxml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-01-24T15:48:37.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProjectSaveManager.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\ProjectSaveManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\ProjectSaveManager.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\ProjectSaveManager.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\ProjectSaveManager.cs",
+              "ViewState": "AgIAAA8EAAAAAAAAAAAiwB4EAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T15:31:11.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VRMenuController.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\UI\\VRMenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\UI\\VRMenuController.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\UI\\VRMenuController.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\UI\\VRMenuController.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAkwLsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T17:23:04.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PerformanceStats.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\PerformanceStats.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\PerformanceStats.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\PerformanceStats.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\PerformanceStats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T18:09:17.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ObjectSelector.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\ObjectSelector.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\ObjectSelector.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\ObjectSelector.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\ObjectSelector.cs",
+              "ViewState": "AgIAANcBAAAAAAAAAAAqwPQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:05:04.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "P1DragDropController.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\P1DragDropController.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\P1DragDropController.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\P1DragDropController.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\P1DragDropController.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAuwM8AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T17:22:27.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FloorBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\FloorBuilder.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\FloorBuilder.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\FloorBuilder.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\FloorBuilder.cs",
+              "ViewState": "AgIAAPoCAAAAAAAAAAAYwAYDAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T20:54:33.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InputActionManager.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Library\\PackageCache\\com.unity.xr.interaction.toolkit@76258c00be3e\\Runtime\\Inputs\\InputActionManager.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.xr.interaction.toolkit@76258c00be3e\\Runtime\\Inputs\\InputActionManager.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Library\\PackageCache\\com.unity.xr.interaction.toolkit@76258c00be3e\\Runtime\\Inputs\\InputActionManager.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.xr.interaction.toolkit@76258c00be3e\\Runtime\\Inputs\\InputActionManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T20:31:32.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WallBuilderVR.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\WallBuilderVR.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\WallBuilderVR.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\WallBuilderVR.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\WallBuilderVR.cs",
+              "ViewState": "AgIAAM4CAAAAAAAAAAAYwNsCAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T20:30:26.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CustomButtonEvent.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\CustomButtonEvent.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\CustomButtonEvent.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\CustomButtonEvent.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\CustomButtonEvent.cs",
+              "ViewState": "AgIAAAgBAAAAAAAAAAArwBQBAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:56:01.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "new.uss",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\new.uss",
+              "RelativeDocumentMoniker": "Assets\\new.uss",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\new.uss",
+              "RelativeToolTip": "Assets\\new.uss",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-15T14:13:59.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WallPaintManager.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\WallPaintManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\WallPaintManager.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\WallPaintManager.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\WallPaintManager.cs",
+              "ViewState": "AgIAAIsBAAAAAAAAAAAAAMgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T10:41:58.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\UI\\MenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\UI\\MenuController.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\UI\\MenuController.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\UI\\MenuController.cs",
+              "ViewState": "AgIAACoFAAAAAAAAAAAUwFEFAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:19:28.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.uxml",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\UI\\main.uxml",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\UI\\main.uxml",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\UI\\main.uxml",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\UI\\main.uxml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-11-15T14:13:33.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ItemManager.cs",
+              "DocumentMoniker": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\ItemManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\ItemManager.cs",
+              "ToolTip": "C:\\Users\\kjano\\projekt\\Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\ItemManager.cs",
+              "RelativeToolTip": "Assets\\Samples\\XR Interaction Toolkit\\3.2.1\\World Space UI\\Scripts\\ItemManager.cs",
+              "ViewState": "AgIAADYBAAAAAAAAAADwv1ABAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:29:32.15Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

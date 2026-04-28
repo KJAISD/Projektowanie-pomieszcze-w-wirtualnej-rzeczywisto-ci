@@ -1,0 +1,17 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/buttonstyle.uss?fileID=7433441132597879392&amp;guid=c9d7500430d4ecc41bc52f25f1d7e35b&amp;type=3#buttonstyle" />
+   <ui:VisualElement name="StartMenuRoot" style="width: 100%; height: 100%; align-items: center; justify-content: center; background-color: rgba(0, 0, 0, 0.8);">
+        <ui:VisualElement name="MenuPanel" style="background-color: rgb(45, 45, 45); padding: 20px; border-radius: 10px; min-width: 400px; align-items: center;">
+            <ui:Label text="Wybierz Projekt" style="font-size: 24px; color: white; margin-bottom: 20px; -unity-font-style: bold;" />
+            
+            <ui:Button name="NewProjectButton" text="Nowy Projekt" class="neumo-button unity-button" style="width: 300px; margin-bottom: 20px; height: 50px; font-size: 18px;" />
+            
+            <ui:Label text="Ostatnie projekty:" style="font-size: 16px; color: white; margin-bottom: 10px; align-self: flex-start; margin-left: 50px;" />
+            
+<ui:ScrollView name="SavedProjectsScrollView" mode="Vertical" 
+    style="height: 300px; width: 300px; background-color: rgb(35, 35, 35); 
+           border-radius: 5px; padding: 5px;">
+</ui:ScrollView>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

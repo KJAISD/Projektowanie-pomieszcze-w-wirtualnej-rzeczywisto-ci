@@ -1,0 +1,22 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi:noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/new.uss?fileID=7433441132597879392&amp;guid=84b8a4073bf158e41a9b42d765026d2f&amp;type=3#new" />
+    <ui:VisualElement name="root" style="flex-direction: row; width: 100%; height: 100%;">
+        <ui:VisualElement name="leftMenu">
+            <ui:Button name="Wybierz" text="Wybierz" class="neumo-button unity-button" />
+            <ui:Button name="Sciany" text="Sciany" class="neumo-button unity-button" />
+            <ui:Button name="Podloga" text="Podloga" class="neumo-button unity-button" />
+            <ui:Button name="Malowanie" text="Malowanie" class="neumo-button unity-button" />
+            <ui:Button name="Lazienka" text="Lazienka" class="neumo-button unity-button" />
+            <ui:Button name="Salon" text="Salon" class="neumo-button unity-button" />
+            <ui:Button name="Kuchnia" text="Kuchnia" class="neumo-button unity-button" />
+            <ui:Button name="Sypialnia" text="Sypialnia" class="neumo-button unity-button" />
+            <ui:Button name="Drzwi" text="Drzwi" class="neumo-button unity-button" />
+            <ui:Button name="Okna" text="Okna" class="neumo-button unity-button" />
+            <ui:Button name="PerformanceButton" text="FPS: OFF" class="neumo-button unity-button" />
+            <ui:Button name="ViewHeightButton" text="Widok 1" class="neumo-button unity-button" />
+            <ui:Button name="SaveButton" text="Zapisz" class="neumo-button unity-button" />
+            <ui:Button name="ExitButton" text="Wyjdz" class="neumo-button unity-button" />
+        </ui:VisualElement>
+        <ui:VisualElement name="rightMenu" />
+    </ui:VisualElement>
+</ui:UXML>
